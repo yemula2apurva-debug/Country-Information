@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">🌍 Country Explorer</div>
+        <p>Discover countries around the world</p>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="tag">WORLD DISCOVERY</span>
+            <h1>Explore The World</h1>
+            <p>Discover countries, cultures and interesting facts from around the globe.</p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="🔍 Search country name..."
+                >
+
+                <select id="regionFilter">
+                    <option value="all">All Regions</option>
+                    <option value="Asia">Asia</option>
+                    <option value="Europe">Europe</option>
+                    <option value="Africa">Africa</option>
+                    <option value="Americas">Americas</option>
+                    <option value="Oceania">Oceania</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="small-heading">DISCOVER</span>
+                <h2>Countries Around The World</h2>
+            </div>
+
+            <p id="countryCount">Loading countries...</p>
+        </div>
+
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <p>Loading country information...</p>
+        </div>
+
+        <div id="countryContainer" class="country-grid"></div>
+
+        <p id="errorMessage" class="error"></p>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Country Explorer | Explore The World 🌎</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
